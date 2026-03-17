@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AZURA Brussels - Les meilleures soirées Afro House à Bruxelles. Événements, DJ, ambiance électrisante garantie.">
+    <meta name="keywords" content="Afro House, Bruxelles, Brussels, Events, Music, Nightlife, Party">
+    <meta name="theme-color" content="#0A1F42">
+    <meta property="og:title" content="AZURA Brussels - Afro House Experience">
+    <meta property="og:description" content="Découvrez les meilleures soirées Afro House à Bruxelles avec AZURA.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://azurabrussels.com">
+    <meta property="og:image" content="https://azurabrussels.com/Logo%20Azura.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AZURA Brussels - Afro House Experience">
+    <meta name="twitter:description" content="Découvrez les meilleures soirées Afro House à Bruxelles avec AZURA.">
+    <title>AZURA Brussels - Afro House Experience</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%230A1F42' width='100' height='100'/%3E%3Ctext x='50' y='50' dominant-baseline='middle' text-anchor='middle' font-size='50' fill='%23D4A574' font-family='Arial'%3EA%3C/text%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect fill='%230A1F42' width='180' height='180'/%3E%3Ctext x='90' y='90' dominant-baseline='middle' text-anchor='middle' font-size='90' fill='%23D4A574' font-family='Arial'%3EA%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span>AZURA</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#events">Événements</a></li>
+                <li><a href="#about">À Propos</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact" class="cta-btn">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+        </div>
+        <div class="hero-content container">
+            <h1 class="hero-title">AZURA<span class="highlight">.</span></h1>
+            <p class="hero-subtitle">L'expérience Afro House incontournable à Bruxelles</p>
+            <p class="hero-description">Immergez-vous dans une ambiance électrisante et authentique</p>
+            <button class="btn btn-primary" onclick="document.getElementById('events').scrollIntoView({behavior: 'smooth'})">
+                Découvrir les Événements
+            </button>
+            <div class="scroll-indicator">
+                <span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events">
+        <div class="container">
+            <h2>Prochaines Soirées</h2>
+            <p class="section-subtitle">Rejoignez-nous pour des nuits inoubliables</p>
+            
+            <div class="events-grid">
+                <div class="event-card" onclick="openEventModal(0)">
+                    <div class="event-image" style="background: linear-gradient(135deg, #FF6B6B 0%, #FF8E72 100%);">
+                        <span class="event-badge">À Venir</span>
+                    </div>
+                    <div class="event-info">
+                        <h3>Vendredi Azura Mix</h3>
+                        <p class="event-date"><i class="far fa-calendar"></i> 22 Mars 2026</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Club Soho Brussels</p>
+                        <p class="event-time"><i class="far fa-clock"></i> 23h00 - 05h00</p>
+                        <p class="event-description">Une sélection des meilleures pistes Afro House avec nos DJ resident</p>
+                        <button class="btn btn-secondary">Voir Détails</button>
+                    </div>
+                </div>
+
+                <div class="event-card" onclick="openEventModal(1)">
+                    <div class="event-image" style="background: linear-gradient(135deg, #4ECDC4 0%, #44A08D 100%);">
+                        <span class="event-badge">À Venir</span>
+                    </div>
+                    <div class="event-info">
+                        <h3>Samedi Soul House</h3>
+                        <p class="event-date"><i class="far fa-calendar"></i> 29 Mars 2026</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> The Loft Brussels</p>
+                        <p class="event-time"><i class="far fa-clock"></i> 22h00 - 06h00</p>
+                        <p class="event-description">Soirée House soul avec guest DJ international spécial</p>
+                        <button class="btn btn-secondary">Voir Détails</button>
+                    </div>
+                </div>
+
+                <div class="event-card" onclick="openEventModal(2)">
+                    <div class="event-image" style="background: linear-gradient(135deg, #F093FB 0%, #F5576C 100%);">
+                        <span class="event-badge">À Venir</span>
+                    </div>
+                    <div class="event-info">
+                        <h3>Jeudi Groove Night</h3>
+                        <p class="event-date"><i class="far fa-calendar"></i> 27 Mars 2026</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Versuz Club</p>
+                        <p class="event-time"><i class="far fa-clock"></i> 23h00 - 05h00</p>
+                        <p class="event-description">La meilleure ambiance groove et afrobeat du jeudi à Bruxelles</p>
+                        <button class="btn btn-secondary">Voir Détails</button>
+                    </div>
+                </div>
+
+                <div class="event-card" onclick="openEventModal(3)">
+                    <div class="event-image" style="background: linear-gradient(135deg, #FFB366 0%, #FF9A76 100%);">
+                        <span class="event-badge">À Venir</span>
+                    </div>
+                    <div class="event-info">
+                        <h3>VIP Premium Night</h3>
+                        <p class="event-date"><i class="far fa-calendar"></i> 5 Avril 2026</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Gatsby Rooftop</p>
+                        <p class="event-time"><i class="far fa-clock"></i> 23h30 - 07h00</p>
+                        <p class="event-description">Expérience VIP avec champagne, service premium et artistes exclusifs</p>
+                        <button class="btn btn-secondary">Voir Détails</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>À Propos d'AZURA</h2>
+                    <p>
+                        AZURA est le collectif musical qui redéfinit la scène Afro House à Bruxelles. Depuis plusieurs années, 
+                        nous créons des expériences inoubliables en réunissant les meilleures talents musicaux et une communauté 
+                        passionnée autour de la musique House authentique et moderne.
+                    </p>
+                    <p>
+                        Notre mission : offrir une plateforme aux artistes africains, promouvoir la diversité musicale et créer 
+                        des espaces inclusifs où chacun peut exprimer sa passion.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>500+</h3>
+                            <p>Personnes par soirée</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>Événements par an</p>
+                        </div>
+                        <div class="stat">
+                            <h3>100%</h3>
+                            <p>Satisfaction garantie</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-music"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2>Questions Fréquentes</h2>
+            <p class="section-subtitle">Tout ce que vous devez savoir</p>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-header" onclick="toggleFaq(this)">
+                        <span>Quelle est la politique d'accès aux événements ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>Tous nos événements sont ouverts à partir de 18 ans. Une pièce d'identité est requise. 
+                        Les entrées sont limitées par endroit, nous vous conseillons de réserver à l'avance pour garantir votre accès.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-header" onclick="toggleFaq(this)">
+                        <span>Comment puis-je réserver mes places ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>Vous pouvez réserver directement via notre modal d'événement ou nous contacter par DM sur 
+                        Instagram (@azurabrussels). Les paiements se font via Virement bancaire ou Paypal.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-header" onclick="toggleFaq(this)">
+                        <span>Quel est le dress code ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>Aucun dress code strict, mais nous encourageons un style élégant et urbain. 
+                        Pensez à porter des chaussures confortables - vous allez danser toute la nuit !</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-header" onclick="toggleFaq(this)">
+                        <span>Les drinks sont-ils chers ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>Nos tarifs sont compétitifs et alignés avec le marché bruxellois. 
+                        Des offres happy hour et des promotions sont régulièrement proposées à nos membres.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-header" onclick="toggleFaq(this)">
+                        <span>Puis-je proposer un ami pour jouer en tant que DJ ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>Nous sommes toujours à la recherche de nouveaux talents ! Contactez-nous via email ou Instagram avec 
+                        un lien vers un mix ou un portfolio. Une sélection des meilleurs artistes est effectuée chaque trimestre.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-header" onclick="toggleFaq(this)">
+                        <span>Y a-t-il des forfaits VIP ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>Oui ! Nous proposons des packages VIP avec accès table réservée, champagne et service privé. 
+                        Pour plus de détails et la tarification, contacter notre équipe VIP directement.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Nous Contacter</h2>
+            <p class="section-subtitle">Avez des questions ? Nous sommes là pour vous !</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p><a href="mailto:info@azurabrussels.com">info@azurabrussels.com</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Téléphone</h3>
+                            <p><a href="tel:+32498765432">+32 498 765 432</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Localisation</h3>
+                            <p>Bruxelles, Belgique</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://instagram.com" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://facebook.com" target="_blank" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="https://twitter.com" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://tiktok.com" target="_blank" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <form class="contact-form" onsubmit="handleFormSubmit(event)">
+                    <input type="text" placeholder="Votre nom" required>
+                    <input type="email" placeholder="Votre email" required>
+                    <textarea placeholder="Votre message" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Envoyer le Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Modal -->
+    <div id="eventModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeEventModal()">&times;</span>
+            <div class="modal-header">
+                <h2 id="modalTitle">Détails de l'Événement</h2>
+            </div>
+            <div class="modal-body">
+                <div id="modalBody"></div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" onclick="handleBooking()">Réserver Maintenant</button>
+                <button class="btn btn-secondary" onclick="closeEventModal()">Fermer</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 AZURA Brussels. Tous droits réservés | Créé avec passion pour la musique</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

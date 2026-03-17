@@ -1,0 +1,13 @@
+# robots.txt - Instructions pour les moteurs de recherche
+
+# Allow all bots
+User-agent: *
+Allow: /
+
+# Disallow admin directories (if any)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /backup/
+
+# Sitemap location
+Sitemap: https://azurabrussels.com/sitemap.xml
